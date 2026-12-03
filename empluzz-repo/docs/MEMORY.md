@@ -675,3 +675,15 @@ after the two Satellite/SpaceXAI phone screens, not a restart; no rejection rece
 on Madrid/Prague time (CET); it falls after his Monday Fluids Lab (ends about 8:30 PM CET).
 Prep focus: integration and test (fixtures, test stands, root cause, data, LabVIEW), plus
 production scaling.
+
+**SpaceX second interview, 2026-12-03.** The Dec 1 interview with Calvin Huynh went well apart from
+the technical question: a cantilever with a point load at the free end, no dimensions. He got
+"breaks near the wall" by intuition, needed prompting for the FBD and moment diagram, and said
+top vs bottom would fail at the same time. Correct framing for next time: max moment F*L at the
+wall, top in tension and bottom in compression for a downward load, equal magnitude only for a
+symmetric section and equal strengths; cracks start in tension (brittle materials, fatigue), and
+the wall corner is a stress concentration, so top at the wall. Calvin said Bastrop and Woodinville
+are separate positions, that Bastrop likely has not picked him since it has not responded, and that
+the usual process is two interviews then an offer. Sophia Castellanos then invited him to the
+**second interview with Starlink Production, Woodinville WA** (Greenhouse availability form, two
+weeks Mon to Fri). Likely the last round; prep should drill fast hand-calc mechanics out loud.
