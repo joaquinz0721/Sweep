@@ -687,3 +687,16 @@ are separate positions, that Bastrop likely has not picked him since it has not 
 the usual process is two interviews then an offer. Sophia Castellanos then invited him to the
 **second interview with Starlink Production, Woodinville WA** (Greenhouse availability form, two
 weeks Mon to Fri). Likely the last round; prep should drill fast hand-calc mechanics out loud.
+
+**SpaceX round 2 scheduled, 2026-12-04.** After one resubmission of availability, Sophia booked it:
+**Mon Dec 7 2026, 8:00 to 8:30 PM CET (11:00 to 11:30 AM Pacific), PHONE call to +1 720-435-0880**,
+interviewer **Adam Bays, Lead Integration & Test Engineer** (Starlink, Redmond; ex manufacturing,
+propulsion and McGregor I&T; machining TA, GD&T, MSA background). AI is prohibited during the
+interview. Prep doc: Google Doc "SpaceX Round 2 Prep - Adam Bays" (1rhUBGSCE2J4DystUMG-ofVvsHxAPu2f8qMTV2nKV7ZM).
+He is back in Madrid (Prague was a vacation); same CET zone. Only campus days that week: Wed 12/9
+(Thermal Eng) and Fri 12/11 (Fluids midterm 2); Thermo Lab final Mon 12/14 2:00 PM, Thermo final
+Wed 12/16 9:00 AM; about an hour commute from campus.
+
+**Boulder part-time jobs (spring 2027), applied as of 2026-12-04:** Sushi Bistro Tasuki, A Cup of
+Peace, Japango, Centro Mexican Kitchen, Big Red F (ALTURA), Postino WineCafe, Kura Sushi (WOTC
+form completed), St Julien banquet server, Boulder Cork host. No work-study. Declines busser roles.
