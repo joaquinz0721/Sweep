@@ -700,3 +700,5 @@ Wed 12/16 9:00 AM; about an hour commute from campus.
 **Boulder part-time jobs (spring 2027), applied as of 2026-12-04:** Sushi Bistro Tasuki, A Cup of
 Peace, Japango, Centro Mexican Kitchen, Big Red F (ALTURA), Postino WineCafe, Kura Sushi (WOTC
 form completed), St Julien banquet server, Boulder Cork host. No work-study. Declines busser roles.
+UPDATE 2026-12-05: SpaceX pushed the Adam Bays call back one hour, to Mon Dec 7 9:00 to 9:30 PM CET
+(12:00 to 12:30 PM Pacific), per Joaquin; the reschedule email was not yet searchable in Gmail.
