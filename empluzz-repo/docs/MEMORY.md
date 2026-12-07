@@ -702,3 +702,10 @@ Peace, Japango, Centro Mexican Kitchen, Big Red F (ALTURA), Postino WineCafe, Ku
 form completed), St Julien banquet server, Boulder Cork host. No work-study. Declines busser roles.
 UPDATE 2026-12-05: SpaceX pushed the Adam Bays call back one hour, to Mon Dec 7 9:00 to 9:30 PM CET
 (12:00 to 12:30 PM Pacific), per Joaquin; the reschedule email was not yet searchable in Gmail.
+CORRECTION 2026-12-07: the "pushed back an hour" was a false alarm (another email); the call ran at the
+original 8:00 PM CET. **Round 2 done 2026-12-07, went well, ran about an hour instead of 30 minutes.**
+Technical: a wooden barrel rain collector, where it fails and how to improve it (hoop stress), plus GD&T
+basics. Adam's team designs, builds, qualifies and ships Starlink antenna, router and mechanical components
+on the production line (more than test). His advice: volume went from 50 to 1,500 so early processes had to
+be redone; when he started he did not ask for help enough. Thank-you to Sophia and a LinkedIn note to Adam
+drafted. Feedback window up to 4 weeks (about 2027-01-04).
