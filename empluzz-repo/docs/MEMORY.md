@@ -716,3 +716,16 @@ Teams call (no video) this week. Almost certainly an offer call after the Adam B
 with CET and Pacific windows. Offer-call checklist given: pay, start/end dates, location (Woodinville vs
 Redmond), housing or relocation stipend, deadline, written offer. Quantinuum status email to Amanda Stein
 (cc Clint Munoz) drafted the same day; Quantinuum presumed a no.
+
+## 18. SPACEX OFFER, 2026-12-08
+
+**Verbal offer from Nina Mangilit (SpaceX university recruiting) on a Teams call, 2026-12-08 11:30 PM CET.**
+- Team: Starlink Production, Woodinville WA. Designs, builds, qualifies and ships Starlink antenna,
+  router and mechanical components on the production line. **Manager: Adam Bays.**
+- Pay: **$37.50/hr**, overtime at 1.5x; expect 50 to 60 hour weeks.
+- Dates: start on a Monday in May or June (options given: May 3, 10, 17, 24, 2027); 12 weeks minimum,
+  extension possible at the manager's discretion. Check against CU spring finals before choosing.
+- Housing: one-time **$3,000 stipend after taxes**; intern LinkedIn group chat and sublet info provided.
+- Deadline: about 5 days, around **2026-12-15**. Written offer letter coming within ~5 days; a background
+  check document also coming. Day 1 needs an unexpired passport.
+- Next on the tracker: mark int-spacex-eng-intern as OFFER on the next publish. Quantinuum presumed a no.
