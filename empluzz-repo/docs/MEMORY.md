@@ -709,3 +709,10 @@ basics. Adam's team designs, builds, qualifies and ships Starlink antenna, route
 on the production line (more than test). His advice: volume went from 50 to 1,500 so early processes had to
 be redone; when he started he did not ask for help enough. Thank-you to Sophia and a LinkedIn note to Adam
 drafted. Feedback window up to 4 weeks (about 2027-01-04).
+
+**SpaceX "exciting update", 2026-12-08.** Nina Mangilit (University Recruiter II, SpaceX university
+recruiting, NinaChristianne.Mangilit@spacex.com) emailed asking for availability for a ~15 minute
+Teams call (no video) this week. Almost certainly an offer call after the Adam Bays round. Reply drafted
+with CET and Pacific windows. Offer-call checklist given: pay, start/end dates, location (Woodinville vs
+Redmond), housing or relocation stipend, deadline, written offer. Quantinuum status email to Amanda Stein
+(cc Clint Munoz) drafted the same day; Quantinuum presumed a no.
