@@ -746,4 +746,6 @@ Redmond), housing or relocation stipend, deadline, written offer. Quantinuum sta
 - No drug test mentioned anywhere in the packet.
 - **ACCEPTED 2026-12-09:** signed the offer with start date **Mon May 10, 2027** (CU spring finals end Apr 30).
   12 weeks runs to Jul 30, extendable. Confirmation email received. Background check still pending.
-  Next: tracker row to ACCEPTED, withdrawal notes (Micron, Ursa Major), thank-you update to Dennis Pretti.
+  Micron and Ursa Major both REJECTED him (no withdrawals needed). Dennis Pretti never replied after the
+  availability email; a gracious thank-you and update was drafted 2026-12-09, to send after the background
+  check clears. Next: tracker row to ACCEPTED; Micron and Ursa Major rows to rejected.
