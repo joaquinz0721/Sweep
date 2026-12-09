@@ -744,3 +744,6 @@ Redmond), housing or relocation stipend, deadline, written offer. Quantinuum sta
 - After accepting: ITAR/I-9 doc list and an InsideX registration email within 3 weeks; that link EXPIRES IN 7 DAYS.
 - Benefits: medical + 401(k) only; enroll within 30 days of hire, or waive for a $20/pay-period credit.
 - No drug test mentioned anywhere in the packet.
+- **ACCEPTED 2026-12-09:** signed the offer with start date **Mon May 10, 2027** (CU spring finals end Apr 30).
+  12 weeks runs to Jul 30, extendable. Confirmation email received. Background check still pending.
+  Next: tracker row to ACCEPTED, withdrawal notes (Micron, Ursa Major), thank-you update to Dennis Pretti.
