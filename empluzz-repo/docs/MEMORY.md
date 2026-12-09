@@ -729,3 +729,18 @@ Redmond), housing or relocation stipend, deadline, written offer. Quantinuum sta
 - Deadline: about 5 days, around **2026-12-15**. Written offer letter coming within ~5 days; a background
   check document also coming. Day 1 needs an unexpired passport.
 - Next on the tracker: mark int-spacex-eng-intern as OFFER on the next publish. Quantinuum presumed a no.
+
+## 19. SPACEX OFFER PACKET READ 2026-12-09 (66-page PDF)
+- Offer letter: Engineering Intern under Adam Bays (Lead Integration & Test Engineer), $37.50/hr non-exempt,
+  at-will, contingent on background check, I-9 and ITAR. He picks the start date from the list:
+  Summer 2027 Mondays May 3/10/17/24, Tue June 1, June 7/14/21; final summer end date Fri Sept 24.
+- Invention agreement: Washington addendum means NO non-compete; 12-month non-solicits narrowed to customers
+  he directly built relationships with and employees he knew. No company confidential info into AI tools.
+  Exhibit A (prior inventions) and Exhibit D (outside activities) are his to fill; likely "None".
+- Arbitration (JAMS, individual only, no class actions). No opt-out window in the document.
+- Applicant NDA (California law) allows sharing that he interviewed and the offer terms.
+- Housing: $3,000 net paid by end of week 3, no repayment clause anywhere. He finds his own housing; a car is
+  effectively needed. Office: 8131 W Bostian Rd A100, Woodinville; day 1 orientation is in Redmond.
+- After accepting: ITAR/I-9 doc list and an InsideX registration email within 3 weeks; that link EXPIRES IN 7 DAYS.
+- Benefits: medical + 401(k) only; enroll within 30 days of hire, or waive for a $20/pay-period credit.
+- No drug test mentioned anywhere in the packet.
