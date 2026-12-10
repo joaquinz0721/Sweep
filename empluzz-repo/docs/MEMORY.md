@@ -754,3 +754,6 @@ Redmond), housing or relocation stipend, deadline, written offer. Quantinuum sta
   device it's registered on. InsideX paperwork must be done before 11:59 PM on Sun May 9 (credentials reset then).
   Day 1 documents: unexpired original US passport covers both ITAR and I-9 (backup: original birth certificate
   plus driver's license). Photocopies mean being sent home. Prior inventions: none, so nothing to send onboarding.
+- **InsideX onboarding SUBMITTED 2026-12-10** (under review). Remaining: background check clearing, LinkedIn post
+  plus the Dennis email after it clears, the Nina sublet-list reply, housing search, and the passport check
+  before May 10.
