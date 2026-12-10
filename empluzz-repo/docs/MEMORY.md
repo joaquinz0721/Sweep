@@ -749,3 +749,8 @@ Redmond), housing or relocation stipend, deadline, written offer. Quantinuum sta
   Micron and Ursa Major both REJECTED him (no withdrawals needed). Dennis Pretti never replied after the
   availability email; a gracious thank-you and update was drafted 2026-12-09, to send after the background
   check clears. Next: tracker row to ACCEPTED; Micron and Ursa Major rows to rejected.
+- **Onboarding email 2026-12-10:** orientation May 10, 2027 at the Redmond office; time and place arrive by the
+  Wednesday before. InsideX registration link sent 2026-12-10, **expires ~2026-12-17**; the passkey is tied to the
+  device it's registered on. InsideX paperwork must be done before 11:59 PM on Sun May 9 (credentials reset then).
+  Day 1 documents: unexpired original US passport covers both ITAR and I-9 (backup: original birth certificate
+  plus driver's license). Photocopies mean being sent home. Prior inventions: none, so nothing to send onboarding.
