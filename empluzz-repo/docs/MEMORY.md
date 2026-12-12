@@ -757,3 +757,6 @@ Redmond), housing or relocation stipend, deadline, written offer. Quantinuum sta
 - **InsideX onboarding SUBMITTED 2026-12-10** (under review). Remaining: background check clearing, LinkedIn post
   plus the Dennis email after it clears, the Nina sublet-list reply, housing search, and the passport check
   before May 10.
+- **BACKGROUND CHECK CLEAR 2026-12-11** (First Advantage order completed; package "BG Check (No DMV/No Drug Test)").
+  So there is no drug test for SpaceX. Offer re-signed 2026-12-10 after Nina's technical re-send (text identical).
+  Now unblocked: LinkedIn announcement and the Dennis Pretti email.
