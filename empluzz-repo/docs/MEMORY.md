@@ -760,3 +760,7 @@ Redmond), housing or relocation stipend, deadline, written offer. Quantinuum sta
 - **BACKGROUND CHECK CLEAR 2026-12-11** (First Advantage order completed; package "BG Check (No DMV/No Drug Test)").
   So there is no drug test for SpaceX. Offer re-signed 2026-12-10 after Nina's technical re-send (text identical).
   Now unblocked: LinkedIn announcement and the Dennis Pretti email.
+- **InsideX login issue (Dec 15 to 18):** after the offer re-sign, a new registration email arrived. He re-registered,
+  but login hangs after the passkey (stored in Chrome's Google Password Manager, unlocked with Windows Hello; Edge
+  can't see it). Emailed onboarding@spacex.com Dec 15 (no reply by Dec 18), then emailed Nina Dec 18. Don't
+  re-register again until they answer. The sublet list is in the Summer 2027 LinkedIn group.
